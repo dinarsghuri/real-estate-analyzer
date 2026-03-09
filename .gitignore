@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Database
+listings.db
+
+# Playwright
+test-results/
+playwright-report/
+blob-report/
+playwright/.auth/
+
+# VS Code
+.vscode/
+
+# Browser recordings/screenshots from brain folder (Optional)
+brain/
+ .system_generated/
